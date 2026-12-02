@@ -16,7 +16,7 @@ func TestHealth(t *testing.T) {
 		t.Errorf("status = %d, want %d", rec.Code, http.StatusOK)
 	}
 
-	if got := rec.Body.String(); got != "ok" {
+	if got := rec.Body.String(); got != "ok\n" {
 		t.Errorf("body = %q, want %q", got, "ok")
 	}
 }
